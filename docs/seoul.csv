@@ -20,3 +20,4 @@ date,region,name,kind,type,house_secd,house_manage_no,pblanc_no,detail_url
 20261125,서울,해링턴 플레이스 문래,아파트,1순위,01,2026000560,2026000560,/ai/aia/selectAPTLttotPblancDetail.do
 20261126,서울,경희궁 에피트,아파트,1순위,01,2026000505,2026000505,/ai/aia/selectAPTLttotPblancDetail.do
 20261127,서울,경희궁 에피트,아파트,1순위,01,2026000505,2026000505,/ai/aia/selectAPTLttotPblancDetail.do
+20261202,서울,청량리 롯데캐슬 하이루체,무순위,불법행위재공급,06,2026930047,2026930047,/ai/aia/selectAPTRemndrLttotPblancDetailView.do
